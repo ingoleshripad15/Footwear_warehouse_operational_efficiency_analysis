@@ -36,23 +36,23 @@ Warehouse management needs visibility into:
 9. Four-page Power BI dashboard
 
 ## Project Workflow
-Phase 1 – Dataset Exploration
-Phase 2 – Database Development
-Phase 3 – Data Quality and Preparation
-Phase 4 – Business Analysis
-Phase 5 – Operational Workload Analysis
-Phase 6 – Operational Cost Modelling
-Phase 7 – Business Recommendations
-Phase 8 – Power BI Reporting
+- Phase 1 – Dataset Exploration
+- Phase 2 – Database Development
+- Phase 3 – Data Quality and Preparation
+- Phase 4 – Business Analysis
+- Phase 5 – Operational Workload Analysis
+- Phase 6 – Operational Cost Modelling
+- Phase 7 – Business Recommendations
+- Phase 8 – Power BI Reporting
 
 ## Power BI Dashboard
 
 The report contains four pages:
 
-Page 1- Executive Overview
-Page 2- Picking & Demand Analysis
-Page 3- Storage Strategy Analysis
-Page 4- Cost & Improvement Analysis
+- Page 1- Executive Overview
+- Page 2- Picking & Demand Analysis
+- Page 3- Storage Strategy Analysis
+- Page 4- Cost & Improvement Analysis
 
 ## Important Data Limitations
 
